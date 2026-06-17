@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FlightSync</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div class="logo">✈️</div>
+      <div>
+        <h1>FlightSync</h1>
+        <p id="subtitle">Sync flight confirmations to Google Calendar.</p>
+      </div>
+      <span id="connectedBadge" class="badge hidden">Connected ✓</span>
+    </header>
+
+    <section id="message" class="message hidden"></section>
+
+    <section id="unauthenticated" class="state hidden">
+      <p>Connect Gmail and Google Calendar to find flight confirmations and add them as calendar events.</p>
+      <button id="connectBtn" class="primary">Connect Gmail &amp; Calendar</button>
+    </section>
+
+    <section id="ready" class="state hidden">
+      <button id="scanBtn" class="primary">Scan Emails</button>
+    </section>
+
+    <section id="scanning" class="state hidden center">
+      <div class="spinner" aria-hidden="true"></div>
+      <p>Scanning your emails…</p>
+    </section>
+
+    <section id="results" class="state hidden">
+      <button id="addAllBtn" class="primary add-all">Add All 0 Flights</button>
+      <div id="flightList" class="flight-list"></div>
+    </section>
+
+    <section id="empty" class="state hidden center">
+      <p>No flight confirmation emails found.</p>
+      <button id="retryEmptyBtn" class="secondary">Scan Again</button>
+    </section>
+
+    <section id="errorState" class="state hidden center">
+      <p id="errorText"></p>
+      <button id="retryErrorBtn" class="secondary">Retry</button>
+    </section>
+  </main>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+* { box-sizing: border-box; }
+body {
+  width: 400px;
+  max-height: 600px;
+  margin: 0;
+  overflow-y: auto;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #172033;
+  background: #f6f8fb;
+}
+.app { padding: 16px; }
+.header { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; position: relative; }
+.logo { font-size: 30px; }
+h1 { font-size: 22px; margin: 0; }
+p { line-height: 1.4; }
+#subtitle { margin: 2px 0 0; color: #607089; font-size: 12px; }
+.badge { margin-left: auto; background: #e5f8ed; color: #137333; border: 1px solid #a8ddb8; border-radius: 999px; padding: 4px 8px; font-size: 11px; font-weight: 700; }
+.hidden { display: none !important; }
+.state { background: white; border: 1px solid #e2e8f0; border-radius: 14px; padding: 14px; box-shadow: 0 2px 8px rgba(21, 31, 48, 0.06); }
+.center { text-align: center; }
+button { border: 0; border-radius: 10px; padding: 10px 12px; font-weight: 700; cursor: pointer; transition: 0.15s ease; }
+button:disabled { cursor: default; opacity: 0.85; }
+.primary { width: 100%; background: #2563eb; color: white; }
+.primary:hover:not(:disabled) { background: #1d4ed8; }
+.secondary { background: #eef2ff; color: #1d4ed8; }
+.secondary:hover:not(:disabled) { background: #dfe7ff; }
+.added { background: #dcfce7; color: #166534; }
+.message { border-radius: 10px; padding: 10px; margin-bottom: 12px; font-size: 13px; }
+.message.info { background: #eaf2ff; color: #1e40af; }
+.message.success { background: #e7f8ed; color: #166534; }
+.message.error { background: #fee2e2; color: #991b1b; }
+.spinner { width: 34px; height: 34px; border-radius: 50%; border: 4px solid #dbeafe; border-top-color: #2563eb; animation: spin 0.9s linear infinite; margin: 12px auto; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.add-all { margin-bottom: 12px; }
+.flight-list { display: flex; flex-direction: column; gap: 10px; }
+.flight-card { border: 1px solid #e5e7eb; border-radius: 12px; padding: 12px; background: #ffffff; }
+.flight-main { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.flight-title { font-weight: 800; font-size: 14px; }
+.flight-number { font-size: 13px; color: #475569; font-weight: 700; }
+.route { font-size: 22px; font-weight: 800; margin: 8px 0; letter-spacing: 0.4px; }
+.flight-meta { color: #64748b; font-size: 12px; margin-bottom: 4px; }
+.flight-card button { width: 100%; margin-top: 8px; }
